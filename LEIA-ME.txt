@@ -1,0 +1,13 @@
+BIG ESPETOS - CARDÁPIO DIGITAL
+
+Precisa de uma hospedagem com PHP 7.3 ou mais novo (com HTTPS). Não precisa de banco de dados.
+
+1. Abra config.php e troque TROQUE-ESTA-SENHA por uma senha sua (mínimo 8 caracteres).
+2. Envie TODO o conteúdo desta pasta para a pasta do site (ex.: public_html).
+3. Cardápio do cliente: https://seusite.com.br/
+4. Painel: https://seusite.com.br/?admin  (digite a senha e abra a aba Configuração)
+5. Na Configuração, confira o link e toque em "Salvar loja e gerar QR".
+
+Se não salvar: dê permissão de escrita a dados.json e à pasta uploads.
+Backup: copie dados.json e a pasta uploads.
+Ao atualizar o sistema no futuro, não substitua dados.json, uploads nem config.php.

@@ -1,0 +1,525 @@
+{
+ "itens": {
+  "i001": {
+   "cat": "Espetos",
+   "img": "50c4d1ad00deb794eeda0d9e4c78d94a.jpg",
+   "nome": "Carne",
+   "preco": null
+  },
+  "i002": {
+   "cat": "Espetos",
+   "nome": "Frango",
+   "preco": 7
+  },
+  "i003": {
+   "cat": "Espetos",
+   "nome": "Coração",
+   "preco": 8
+  },
+  "i004": {
+   "cat": "Espetos",
+   "nome": "Queijo",
+   "preco": 7
+  },
+  "i005": {
+   "cat": "Espetos",
+   "nome": "Carne moída",
+   "preco": 8
+  },
+  "i006": {
+   "cat": "Espetos",
+   "nome": "Carne moída de charque",
+   "preco": 8
+  },
+  "i007": {
+   "cat": "Espetos",
+   "img": "baaabe96a077ade7a16e82021cb8f619.jpg",
+   "nome": "Frango com bacon",
+   "preco": 7
+  },
+  "i008": {
+   "cat": "Espetos",
+   "nome": "Cupim",
+   "preco": 9
+  },
+  "i009": {
+   "cat": "Espetos",
+   "nome": "Porco",
+   "off": true,
+   "preco": null
+  },
+  "i010": {
+   "cat": "Espetos",
+   "nome": "Carne com queijo",
+   "preco": 9
+  },
+  "i011": {
+   "cat": "Espetos",
+   "nome": "Ovo com bacon",
+   "preco": 7
+  },
+  "i012": {
+   "cat": "Espetos",
+   "nome": "Pão de alho",
+   "preco": 7
+  },
+  "i013": {
+   "cat": "Petiscos",
+   "nome": "Filé com fritas",
+   "preco": 25
+  },
+  "i014": {
+   "cat": "Petiscos",
+   "nome": "Calabresa com fritas",
+   "preco": 20
+  },
+  "i015": {
+   "cat": "Petiscos",
+   "nome": "Calabresa com cuscuz",
+   "preco": 20
+  },
+  "i016": {
+   "cat": "Petiscos",
+   "nome": "Camarão alho e óleo",
+   "preco": 25
+  },
+  "i017": {
+   "cat": "Petiscos",
+   "nome": "Batata frita",
+   "preco": 15
+  },
+  "i018": {
+   "cat": "Petiscos",
+   "nome": "Cuscuz P",
+   "preco": 5
+  },
+  "i019": {
+   "cat": "Petiscos",
+   "nome": "Tripa",
+   "preco": 15
+  },
+  "i020": {
+   "cat": "Petiscos",
+   "nome": "Tripa com cuscuz",
+   "preco": 20
+  },
+  "i021": {
+   "cat": "Petiscos",
+   "nome": "Arrumadinho",
+   "preco": 25
+  },
+  "i022": {
+   "cat": "Petiscos",
+   "nome": "Mini salgado (10 und)",
+   "preco": null
+  },
+  "i023": {
+   "cat": "Petiscos",
+   "nome": "Pastel de carne de sol na nata",
+   "preco": 13
+  },
+  "i024": {
+   "cat": "Petiscos",
+   "nome": "Bolinho de queijo",
+   "preco": 13
+  },
+  "i025": {
+   "cat": "Caldos",
+   "nome": "Caldo de fava",
+   "preco": 8
+  },
+  "i026": {
+   "cat": "Caldos",
+   "nome": "Caldo de charque",
+   "preco": 8
+  },
+  "i027": {
+   "cat": "Sucos",
+   "nome": "Suco sem leite (copo)",
+   "preco": 6
+  },
+  "i028": {
+   "cat": "Sucos",
+   "nome": "Suco com leite (copo)",
+   "preco": 7
+  },
+  "i029": {
+   "cat": "Sucos",
+   "nome": "Suco sem leite (jarra)",
+   "preco": 12
+  },
+  "i030": {
+   "cat": "Sucos",
+   "nome": "Suco com leite (jarra)",
+   "preco": 13
+  },
+  "i031": {
+   "cat": "Energético",
+   "nome": "Red Bull",
+   "preco": 12
+  },
+  "i032": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Guaraná (lata)",
+   "preco": 5
+  },
+  "i033": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Guaraná zero (lata)",
+   "preco": 5
+  },
+  "i034": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Fanta (lata)",
+   "preco": 5
+  },
+  "i035": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Coca-Cola (lata)",
+   "preco": 6
+  },
+  "i036": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Coca-Cola zero (lata)",
+   "preco": 6
+  },
+  "i037": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Soda (lata)",
+   "preco": 5
+  },
+  "i038": {
+   "cat": "Refrigerantes e águas",
+   "nome": "H2O",
+   "preco": 7
+  },
+  "i039": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Água",
+   "preco": null
+  },
+  "i040": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Água tônica",
+   "preco": 5
+  },
+  "i041": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Água com gás 500 ml",
+   "preco": 4
+  },
+  "i042": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Água sem gás 500 ml",
+   "preco": 3
+  },
+  "i043": {
+   "cat": "Refrigerantes e águas",
+   "nome": "Água de coco 500 ml",
+   "preco": 10
+  },
+  "i044": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Guaraná 1 L",
+   "preco": 7
+  },
+  "i045": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Soda 1 L",
+   "preco": 7
+  },
+  "i046": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Fanta 1 L",
+   "preco": 7
+  },
+  "i047": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Coca-Cola vidro 1 L",
+   "preco": 10
+  },
+  "i048": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Coca-Cola pet 1 L",
+   "preco": 10
+  },
+  "i049": {
+   "cat": "Refrigerantes 1 L",
+   "nome": "Coca-Cola zero 1 L",
+   "preco": 10
+  },
+  "i050": {
+   "cat": "Refrigerantes 2 L",
+   "nome": "Guaraná 2 L",
+   "preco": 15
+  },
+  "i051": {
+   "cat": "Refrigerantes 2 L",
+   "nome": "Coca-Cola 2 L",
+   "preco": 15
+  },
+  "i052": {
+   "cat": "Refrigerantes 2 L",
+   "nome": "Soda 2 L",
+   "preco": null
+  },
+  "i053": {
+   "cat": "Drinks",
+   "nome": "Drink de morango",
+   "preco": 18
+  },
+  "i054": {
+   "cat": "Drinks",
+   "nome": "Drink de kiwi",
+   "preco": 15
+  },
+  "i055": {
+   "cat": "Long neck e latas",
+   "nome": "Corona",
+   "preco": 10
+  },
+  "i056": {
+   "cat": "Long neck e latas",
+   "nome": "Budweiser",
+   "preco": 8
+  },
+  "i057": {
+   "cat": "Long neck e latas",
+   "nome": "Budweiser zero",
+   "preco": 8
+  },
+  "i058": {
+   "cat": "Long neck e latas",
+   "nome": "Spaten",
+   "preco": null
+  },
+  "i059": {
+   "cat": "Long neck e latas",
+   "nome": "Stella",
+   "preco": 9
+  },
+  "i060": {
+   "cat": "Long neck e latas",
+   "nome": "Heineken",
+   "preco": 9
+  },
+  "i061": {
+   "cat": "Long neck e latas",
+   "nome": "Heineken zero",
+   "preco": 9
+  },
+  "i062": {
+   "cat": "Long neck e latas",
+   "nome": "Brahma 300 ml",
+   "preco": 4
+  },
+  "i063": {
+   "cat": "Long neck e latas",
+   "nome": "Skol 300 ml",
+   "preco": 4
+  },
+  "i064": {
+   "cat": "Long neck e latas",
+   "nome": "Itaipava 250 ml",
+   "preco": 4
+  },
+  "i065": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Skol 600 ml",
+   "preco": 10
+  },
+  "i066": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Budweiser 600 ml",
+   "preco": 12
+  },
+  "i067": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Brahma chopp 600 ml",
+   "preco": 10
+  },
+  "i068": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Heineken 600 ml",
+   "preco": 15
+  },
+  "i069": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Spaten 600 ml",
+   "preco": 12
+  },
+  "i070": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Original 600 ml",
+   "preco": 12
+  },
+  "i071": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Torre de cerveja P",
+   "preco": 50
+  },
+  "i072": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Torre de cerveja G",
+   "preco": 60
+  },
+  "i073": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Ice Cabaré",
+   "preco": 10
+  },
+  "i074": {
+   "cat": "Cervejas 600 ml",
+   "nome": "Skol Beats",
+   "preco": 10
+  },
+  "i075": {
+   "cat": "Whisky",
+   "nome": "Ballantines (garrafa)",
+   "preco": 90
+  },
+  "i076": {
+   "cat": "Whisky",
+   "nome": "Chivas (garrafa)",
+   "preco": null
+  },
+  "i077": {
+   "cat": "Whisky",
+   "nome": "Black & White (garrafa)",
+   "preco": 85
+  },
+  "i078": {
+   "cat": "Whisky",
+   "nome": "Old Parr (garrafa)",
+   "preco": 135
+  },
+  "i079": {
+   "cat": "Whisky",
+   "nome": "Red Label (garrafa)",
+   "preco": 130
+  },
+  "i080": {
+   "cat": "Doses",
+   "nome": "Montilla (dose)",
+   "preco": 5
+  },
+  "i081": {
+   "cat": "Doses",
+   "nome": "Campari (dose)",
+   "preco": 8
+  },
+  "i082": {
+   "cat": "Doses",
+   "nome": "Dreher (dose)",
+   "preco": 5
+  },
+  "i083": {
+   "cat": "Doses",
+   "nome": "Fogo Paulista (dose)",
+   "preco": 5
+  },
+  "i084": {
+   "cat": "Doses",
+   "nome": "Red Label (dose)",
+   "preco": 12
+  },
+  "i085": {
+   "cat": "Doses",
+   "nome": "Old Parr (dose)",
+   "preco": 15
+  },
+  "i086": {
+   "cat": "Doses",
+   "nome": "Black & White (dose)",
+   "preco": 8
+  },
+  "i087": {
+   "cat": "Cachaças e outros",
+   "nome": "Matuta cristal 1 L",
+   "preco": 35
+  },
+  "i088": {
+   "cat": "Cachaças e outros",
+   "nome": "Matuta mel 1 L",
+   "preco": 52
+  },
+  "i089": {
+   "cat": "Cachaças e outros",
+   "nome": "Matuta cristal 300 ml",
+   "preco": 14
+  },
+  "i090": {
+   "cat": "Cachaças e outros",
+   "nome": "Matuta umburana 300 ml",
+   "preco": 16
+  },
+  "i091": {
+   "cat": "Cachaças e outros",
+   "nome": "Matuta bálsamo 300 ml",
+   "preco": 16
+  },
+  "i092": {
+   "cat": "Cachaças e outros",
+   "nome": "Moderada 1 L",
+   "preco": 25
+  },
+  "i093": {
+   "cat": "Cachaças e outros",
+   "nome": "Moderada 300 ml",
+   "preco": 12
+  },
+  "i094": {
+   "cat": "Cachaças e outros",
+   "nome": "Mata Limpa 300 ml",
+   "preco": 12
+  },
+  "i095": {
+   "cat": "Cachaças e outros",
+   "nome": "Pitu limão (lata)",
+   "preco": 8
+  },
+  "i096": {
+   "cat": "Cachaças e outros",
+   "nome": "Pitu (lata)",
+   "preco": 8
+  },
+  "i097": {
+   "cat": "Cachaças e outros",
+   "nome": "Montilla 1 L",
+   "preco": 35
+  },
+  "i098": {
+   "cat": "Cachaças e outros",
+   "nome": "Dreher 1 L",
+   "preco": 30
+  },
+  "i099": {
+   "cat": "Cachaças e outros",
+   "nome": "Vinho",
+   "preco": 25
+  },
+  "i100": {
+   "cat": "Cachaças e outros",
+   "nome": "Vodka Smirnoff",
+   "preco": 60
+  },
+  "i1798063637855": {
+   "cat": "Espetos",
+   "desc": "",
+   "img": null,
+   "nome": "Picanha",
+   "off": false,
+   "preco": 12
+  }
+ },
+ "loja": {
+  "config": {
+   "capa": "19c52ca4c89ad2f404a0fda1bcef9c35.jpg",
+   "logo": "b19b10f9525d44e17959fa92dd90aa4a.jpg",
+   "nome": "",
+   "sub": "",
+   "link": "",
+   "cats": "Espetos, Petiscos, Caldos, Sucos, Energético, Refrigerantes e águas, Refrigerantes 1 L, Refrigerantes 2 L, Drinks, Long neck e latas, Cervejas 600 ml, Whisky, Doses, Cachaças e outros"
+  }
+ }
+}
