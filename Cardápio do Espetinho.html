@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cardápio do Espetinho</title>
+<meta name="claude:search" content="Cardápio digital de espetinho com abas de categorias, fotos, descrições e preços. Tem uma área de configuração para editar os itens e gerar o QR code.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d1b1a;--card:#282523;--tx:#f6f2ec;--mut:#bcb4ab;--brasa:#c24e0a;--ouro:#ff8c1a;--ln:#3d3834;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 'Source Sans 3',system-ui,sans-serif}
+header{background:var(--brasa);color:#fff;text-align:center}
+h1,h2,h3,.p,nav button{font-family:Oswald,'Arial Narrow',sans-serif}
+h2{text-transform:uppercase;letter-spacing:.06em;font-weight:600;border-bottom:1px solid var(--ouro)}
+.w{max-width:760px;margin:auto}
+h1{line-height:1.15;margin:0;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+header p{margin:12px auto 0;padding-top:10px;border-top:1px solid var(--ouro);width:max-content;max-width:100%}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--ln)}
+nav .w{display:flex;overflow-x:auto;padding:0 8px}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:14px 12px;margin:0 auto;color:var(--mut)}
+nav button.on{background:none;color:var(--tx);border-bottom-color:var(--ouro)}
+button,input,textarea,select{font:inherit;color:inherit}
+button{border:1px solid var(--ln);background:var(--card);border-radius:4px;padding:8px 16px;cursor:pointer;white-space:nowrap}
+button.on,button.pri{background:var(--brasa);border-color:var(--brasa);color:#fff}
+main{padding:16px;min-height:50vh}
+.foto{flex:none;object-fit:cover;display:grid;place-items:center;background:var(--ln)}
+.item div.t{flex:1;min-width:0;display:flex;flex-direction:column}
+h3{margin:0 0 2px;font-size:1.1rem;font-weight:500}
+.d{color:var(--mut);font-size:.92rem;margin:0 0 6px}
+.p{margin-top:auto;font-weight:600;font-size:1.15rem}
+.off{opacity:.5}
+.tag{margin-left:8px;font:600 .8rem 'Source Sans 3',sans-serif;color:var(--mut)}
+.aviso{color:var(--mut);font-size:.9rem}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:6px;padding:16px;margin-bottom:14px}
+label{display:block;margin:10px 0;font-size:.9rem}
+input:not([type=checkbox]),textarea,select{width:100%;padding:10px;border:1px solid var(--ln);border-radius:10px;background:var(--bg)}
+dialog{border:0;border-radius:6px;width:min(94vw,440px);background:var(--card);color:var(--tx)}
+#qr{background:#fff;padding:16px;width:max-content;margin:12px 0}
+#qr:empty{display:none}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0;border-bottom:1px solid var(--ln);padding-bottom:8px}
+.row span{flex:1;min-width:120px}
+header{background-size:cover;background-position:center;text-shadow:0 1px 6px #0009}
+#logo{border-radius:50%;object-fit:cover;border:3px solid var(--ouro)}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:12px;align-content:start}
+main>*{min-width:0}
+img{max-width:100%}
+main>h2,main>p,main>.box{grid-column:1/-1;margin-bottom:0}
+main>h2{text-align:left;font-size:1.15rem;margin-top:16px;padding-bottom:6px}
+.item{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:12px;margin:0;padding:12px;background:var(--card);border:1px solid var(--ln);border-radius:10px}
+.item .foto{width:clamp(84px,26vw,112px);height:auto;aspect-ratio:1;border-radius:8px;font-size:32px}
+.item div.t{align-self:stretch}
+.item .p{text-align:left;padding-top:6px}
+h1{font-size:clamp(1.6rem,7vw,2.4rem)}
+#logo{width:72px;height:72px;margin-bottom:8px}
+.mini{width:56px;height:56px;object-fit:cover;border-radius:4px;background:var(--ln);display:grid;place-items:center}
+header{padding:24px 16px 20px}
+header{background-color:#000;border-bottom:1px solid var(--ouro);padding:0}
+header{position:relative}
+#banner{display:block;width:100%;height:clamp(96px,25vw,130px);object-fit:cover;object-position:center 85%}
+header .w{position:absolute;inset:0;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-content:center;align-items:center;text-align:left;padding:0 16px;background:linear-gradient(90deg,#000b,#0000 80%)}
+header #logo{grid-row:span 2;width:76px;height:76px;margin:0;border:2px solid var(--ouro);background:#000}
+header h1{font-size:1.5rem;align-self:end}
+header p{margin:0;padding:0;border:0;width:auto;align-self:start;color:#fff;font-size:.9rem}
+h1,main>h2,.p{color:var(--ouro)}
+.w{max-width:960px}
+header{max-width:960px;margin:0 auto}
+nav .w{padding:0 4px}
+nav button{margin:0}
+</style>
+</head>
+<body>
+<header id="capa"><img id="banner" src="/_blob/bba851fd5be38bf620259ec1696bbcbd" alt=""><div class="w"><img id="logo" src="/_blob/11e600788864a62bd26396fe3b64e169" alt="Logo BIG Espetos"><h1 id="nome">Espetinho da Brasa</h1><p id="sub">Assado na hora, no carvão.</p></div></header>
+<nav><div class="w" id="abas"></div></nav>
+<main class="w" id="main"><p class="aviso">Carregando o cardápio…</p></main>
+<dialog id="dlg">
+<label>Nome<input id="fn"></label>
+<label>Descrição<textarea id="fd" rows="3"></textarea></label>
+<label>Preço (R$)<input id="fp" inputmode="decimal"></label>
+<label>Categoria<select id="fc"></select></label>
+<label>Foto<input id="ff" type="file" accept="image/*"></label>
+<label><input id="fo" type="checkbox"> Esgotado</label>
+<p id="erro" class="aviso" role="alert"></p>
+<div class="row"><button class="pri" id="salvar">Salvar item</button><button id="fechar">Cancelar</button></div>
+</dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const EX=[['Espetinho de carne','Alcatra em cubos, sal grosso e brasa. Acompanha farofa.',10,'Bovinos'],['Frango com bacon','Peito de frango suculento enrolado no bacon.',9,'Frango'],['Queijo coalho','Dourado na brasa, com melaço opcional.',8,'Queijos'],['Linguiça toscana','Linguiça artesanal com vinagrete.',8,'Suínos'],['Feijão tropeiro','Porção com linguiça, ovo e couve.',14,'Acompanhamentos'],['Macaxeira frita','Crocante, com manteiga de garrafa.',15,'Acompanhamentos'],['Refrigerante lata','350 ml, bem gelado.',6,'Bebidas'],['Suco natural','Copo de 400 ml. Pergunte os sabores.',7,'Bebidas'],['Combo da brasa','3 espetinhos à escolha, farofa, vinagrete e 1 refrigerante.',32,'Combos']].map((a,i)=>({id:'ex'+i,nome:a[0],desc:a[1],preco:a[2],cat:a[3]}));
+let db,assets,itens=[],cfg={},aba='Todos',admin=false,exemplo=true,edit=null;
+const LEG={ex0:'Bovinos',ex1:'Frango',ex2:'Queijos',ex3:'Suínos'};
+const catDe=i=>i.cat==='Espetinhos'&&LEG[i.id]||i.cat;
+const cats=()=>{const s=!cfg.cats||cfg.cats==='Espetinhos, Acompanhamentos, Bebidas'?'Bovinos, Frango, Suínos, Queijos, Acompanhamentos, Bebidas, Combos':cfg.cats;const c=s.split(',').map(x=>x.trim()).filter(Boolean);for(const i of lista()){const k=catDe(i);if(k&&!c.includes(k))c.push(k)}return c};
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function btn(t,fn,cls){const b=el('button',cls,t);b.onclick=fn;return b}
+const brl=n=>n==null?'Consulte':Number(n).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const lista=()=>exemplo?EX:itens;
+
+function render(){
+  $('nome').textContent=cfg.nome||'BIG Espetos';
+  const fonte=cfg.capa?'/_blob/'+encodeURIComponent(cfg.capa):'/_blob/bba851fd5be38bf620259ec1696bbcbd';
+  if($('banner').getAttribute('src')!==fonte)$('banner').src=fonte;
+  $('sub').textContent=cfg.sub||'Assado na hora, no carvão.';
+  const marca=cfg.logo?'/_blob/'+encodeURIComponent(cfg.logo):'/_blob/11e600788864a62bd26396fe3b64e169';
+  if($('logo').getAttribute('src')!==marca)$('logo').src=marca;
+  const abas=['Todos',...cats(),...(assets?['Configuração']:[])];
+  $('abas').replaceChildren(...abas.map(c=>{const conf=c==='Configuração';return btn(c,()=>{admin=conf;if(!conf)aba=c;render();if(conf)painel()},(conf?admin:!admin&&aba===c)?'on':'')}));
+  if(admin){listaAdmin();listaCats();return}
+  const m=$('main');m.replaceChildren();
+  if(exemplo)m.append(el('p','aviso','Itens e preços de exemplo.'));
+  const vis=lista().filter(i=>aba==='Todos'||catDe(i)===aba);
+  if(!vis.length)m.append(el('p','aviso','Nenhum item nesta categoria.'));
+  const ordem=cats();vis.sort((a,b)=>ordem.indexOf(catDe(a))-ordem.indexOf(catDe(b)));let secao;
+  for(const i of vis){
+    if(catDe(i)!==secao){secao=catDe(i);m.append(el('h2','',secao))}
+    const a=el('article','item'+(i.off?' off':''));
+    let f;
+    if(i.img){f=el('img','foto');f.src='/_blob/'+i.img;f.alt=i.nome;f.loading='lazy'}else f=el('div','foto',catDe(i)==='Bebidas'?'🥤':catDe(i)==='Acompanhamentos'?'🍟':'🍢');
+    const t=el('div','t'),n=el('h3','',i.nome);if(i.off)n.append(el('span','tag','Esgotado'));t.append(n,el('p','d',i.desc),el('span','p',brl(i.preco)));
+    a.append(t);if(i.img)a.prepend(f);m.append(a);
+  }
+}
+
+function painel(){
+  const m=$('main');m.replaceChildren();
+  const loja=el('section','box');loja.append(el('h3','','Sua loja e QR code'));
+  const campos={};
+  for(const [k,t] of [['nome','Nome do espetinho'],['sub','Frase de destaque'],['link','Link do cardápio (para o QR code)']]){
+    const l=el('label','',t),inp=el('input');inp.value=cfg[k]||'';campos[k]=inp;l.append(inp);loja.append(l);
+  }
+  const msg=el('p','aviso'),qr=el('div');qr.id='qr';
+  const gerar=()=>{qr.replaceChildren();const u=campos.link.value.trim();if(u&&window.QRCode)new QRCode(qr,{text:u,width:220,height:220})};
+  loja.append(btn('Salvar loja e gerar QR',async()=>{
+    const d={};for(const k in campos)d[k]=campos[k].value.trim();
+    try{const novo={...cfg,...d};await db.doc('loja/config').set(novo);cfg=novo;msg.textContent='Loja salva.';gerar();render()}catch(e){msg.textContent='Não foi possível salvar. Tente de novo.'}
+  },'pri'),msg,qr);
+  for(const [k,t] of [['capa','Enviar foto de capa'],['logo','Enviar logo']])loja.append(btn(t,()=>escolher(async f=>{
+    try{msg.textContent='Enviando…';const novo={...cfg,[k]:await enviar(f)};await db.doc('loja/config').set(novo);cfg=novo;msg.textContent='Imagem salva.';render()}catch(e){msg.textContent='Não foi possível enviar a imagem.'}
+  })));
+  const its=el('section','box');its.id='its';
+  loja.append(btn('Usar a capa padrão',async()=>{
+    try{const novo={...cfg,capa:null};await db.doc('loja/config').set(novo);cfg=novo;msg.textContent='Capa padrão aplicada.';render()}catch(e){msg.textContent='Não foi possível trocar a capa.'}
+  }));
+  const cs=el('section','box');cs.id='cs';
+  m.append(loja,cs,its);gerar();listaCats();listaAdmin();
+}
+
+async function salvarCats(c){const novo={...cfg,cats:c.join(', ')};await db.doc('loja/config').set(novo);cfg=novo}
+function listaCats(){
+  const s=$('cs');if(!s)return;
+  s.replaceChildren(el('h3','','Categorias'));
+  if(!db)return;
+  const msg=el('p','aviso');msg.setAttribute('role','status');
+  const limpo=v=>v.replace(/,/g,' ').trim();
+  const invalido=n=>!n||['todos','configuração',...cats().map(x=>x.toLowerCase())].includes(n.toLowerCase());
+  const feito=()=>{aba='Todos';render();listaCats()};
+  for(const c of cats()){
+    const r=el('div','row'),inp=el('input');inp.value=c;inp.style.cssText='flex:1;min-width:140px;width:auto';inp.setAttribute('aria-label','Nome da categoria '+c);
+    const ren=btn('Renomear',async()=>{
+      const n=limpo(inp.value);if(n===c)return;
+      if(invalido(n)&&n.toLowerCase()!==c.toLowerCase()){msg.textContent='Use um nome novo e diferente.';return}
+      ren.disabled=true;
+      try{await garantir();const afetados=lista().filter(i=>catDe(i)===c).map(i=>i.id);await salvarCats(cats().map(x=>x===c?n:x));for(const id of afetados)await db.doc('itens/'+id).update({cat:n});feito()}catch(e){ren.disabled=false;msg.textContent='Não foi possível renomear. Tente de novo.'}
+    });
+    const del=btn('Apagar',async()=>{
+      const q=lista().filter(i=>catDe(i)===c).length;
+      if(q){msg.textContent=`"${c}" tem ${q} item(ns). Mude-os de categoria em Editar ou exclua-os antes.`;return}
+      if(cats().length<2){msg.textContent='Mantenha pelo menos uma categoria.';return}
+      if(del.textContent==='Apagar'){del.textContent='Confirmar';return}
+      try{await salvarCats(cats().filter(x=>x!==c));feito()}catch(e){msg.textContent='Não foi possível apagar.'}
+    });
+    r.append(inp,ren,del);s.append(r);
+  }
+  const nova=el('input');nova.placeholder='Nome da nova categoria';nova.setAttribute('aria-label','Nome da nova categoria');
+  s.append(nova,btn('+ Criar categoria',async()=>{
+    const n=limpo(nova.value);if(invalido(n)){msg.textContent='Digite um nome que ainda não exista.';return}
+    try{await salvarCats([...cats(),n]);feito()}catch(e){msg.textContent='Não foi possível criar.'}
+  },'pri'),msg);
+}
+function listaAdmin(){
+  const s=$('its');if(!s)return;
+  s.replaceChildren(el('h3','','Itens do cardápio'));
+  if(!db){s.append(el('p','aviso','Entre na sua conta para editar.'));return}
+  const msg=el('p','aviso');msg.setAttribute('role','status');
+  s.append(btn('+ Adicionar item',async()=>{try{await garantir();abrir(null)}catch(e){msg.textContent='Falha ao salvar.'}},'pri'),msg);
+  for(const i of lista()){
+    const r=el('div','row');
+    let mini;if(i.img){mini=el('img','mini');mini.src='/_blob/'+i.img;mini.alt=''}else mini=el('div','mini','📷');
+    const foto=btn(i.img?'Trocar foto':'Adicionar foto',()=>escolher(async f=>{
+      try{foto.textContent='Enviando…';const img=await enviar(f);await garantir();await db.doc('itens/'+i.id).update({img})}catch(e){foto.textContent='Falhou, tente de novo'}
+    }),'pri');
+    const del=btn('Excluir',async()=>{if(del.textContent==='Excluir'){del.textContent='Confirmar exclusão';return}try{await garantir();await db.doc('itens/'+i.id).delete()}catch(e){del.textContent='Falhou'}});
+    r.append(mini,el('span','',i.nome+' · '+brl(i.preco)),foto,btn('Editar',async()=>{try{await garantir();abrir(i)}catch(e){msg.textContent='Falha ao salvar.'}}),del);s.append(r);
+  }
+}
+
+function escolher(fn){const f=el('input');f.type='file';f.accept='image/*';f.onchange=()=>f.files[0]&&fn(f.files[0]);f.click()}
+const enviar=async f=>(await assets.upload(await reduzir(f))).id;
+async function garantir(){if(!exemplo)return;for(const {id,...d} of EX)await db.doc('itens/'+id).set(d)}
+function abrir(i){
+  edit=i;const x=i||{};
+  $('fc').replaceChildren(...cats().map(c=>new Option(c,c)));
+  $('fn').value=x.nome||'';$('fd').value=x.desc||'';$('fp').value=x.preco!=null?String(x.preco).replace('.',','):'';
+  $('fc').value=catDe(x)||cats()[0];$('fo').checked=!!x.off;$('ff').value='';$('erro').textContent='';
+  $('dlg').showModal();
+}
+async function reduzir(file){
+  const b=await createImageBitmap(file),k=Math.min(1,900/Math.max(b.width,b.height));
+  const c=el('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);
+  return new Promise(r=>c.toBlob(r,'image/jpeg',.82));
+}
+$('fechar').onclick=()=>$('dlg').close();
+$('salvar').onclick=async()=>{
+  const nome=$('fn').value.trim(),txt=$('fp').value.trim(),preco=txt?Number(txt.replace(/[^\d,]/g,'').replace(',','.')):null;
+  if(!nome||(txt&&!(preco>0))){$('erro').textContent='Preencha o nome e, se houver, um preço válido (ex.: 8,50).';return}
+  $('salvar').disabled=true;$('erro').textContent='Salvando…';
+  try{
+    let img=edit?.img||null;const f=$('ff').files[0];
+    if(f)img=(await assets.upload(await reduzir(f))).id;
+    const id=edit?edit.id:'i'+Date.now();
+    await db.doc('itens/'+id).set({nome,preco,desc:$('fd').value.trim(),cat:$('fc').value,off:$('fo').checked,img});
+    $('dlg').close();
+  }catch(e){$('erro').textContent='Não foi possível salvar. Confira a foto e tente de novo.'}
+  $('salvar').disabled=false;
+};
+
+(async()=>{
+  const c=window.claude;
+  db=c?await c.use('db'):null;
+  if(!db){$('main').textContent='Não foi possível abrir o cardápio. Entre na sua conta ou peça o cardápio no balcão.';return}
+  c.use('assets').then(a=>{assets=a;render()});
+  db.doc('loja/config').onSnapshot(s=>{cfg=s.exists?{...s.data()}:{};if(!admin)render()});
+  db.collection('itens').limit(1000).onSnapshot(q=>{itens=q.docs.map(d=>({...d.data(),id:d.id}));exemplo=!itens.length;render()},()=>{$('main').textContent='Não foi possível carregar. Atualize a página.'});
+})();
+</script>
+</body>
+</html>
